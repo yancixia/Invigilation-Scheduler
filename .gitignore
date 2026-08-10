@@ -1,0 +1,21 @@
+﻿# ===== 构建产物 =====
+build/
+out/
+.vs/
+.vscode/
+.qtcreator/
+*.user
+
+# ===== 隐私数据（推公开仓库前必须排除）=====
+# 含教师姓名/邮箱/企业微信 ID、学生学号姓名、考试安排等真实数据
+*.csv
+*.rar
+*.docx
+*.pptx
+*.xlsx
+
+# ===== 其他 =====
+*.exe
+*.obj
+*.log
+.DS_Store
