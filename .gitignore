@@ -6,16 +6,43 @@ out/
 .qtcreator/
 *.user
 
+# CMake / Ninja 生成文件
+CMakeCache.txt
+CMakeFiles/
+*.ninja
+*.ninja_deps
+*.ninja_log
+cmake_install.cmake
+
+# Qt Auto‑moc、部署缓存
+*_autogen/
+.qt/
+
 # ===== 隐私数据（推公开仓库前必须排除）=====
 # 含教师姓名/邮箱/企业微信 ID、学生学号姓名、考试安排等真实数据
 *.csv
 *.rar
+*.zip
+*.7z
 *.docx
 *.pptx
 *.xlsx
+*.pdf
 
-# ===== 其他 =====
+# ===== 二进制与中间文件 =====
 *.exe
 *.obj
+*.o
+*.a
+*.lib
+*.dll
+*.pdb
+
+# 日志、临时文件
 *.log
+*.tmp
+*.temp
+
+# OS 系统垃圾
 .DS_Store
+Thumbs.db
